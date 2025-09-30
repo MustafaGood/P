@@ -1,3 +1,8 @@
+"""Uppgift 1: demonstration av olika sätt att skriva ut text i Python.
+
+Skrivet av: Mustafa Salahuddin Al-Jashaami - mual2503
+"""
+
 def main():
     # 1. Enkel utskrift med automatisk radbrytning
     print("Hello World")

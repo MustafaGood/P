@@ -1,6 +1,9 @@
-"""Uppgift 4: 
+"""Uppgift 4: Beräkna moms (mervärdesskatt) och formatera numeriskt resultat.
+
+Skrivet av: Mustafa Salahuddin Al-Jashaami - mual2503
 """
-VAT_RATE_PERCENT: float = 25.0  
+
+VAT_RATE_PERCENT: float = 25.0
 
 def main() -> None:
     try:

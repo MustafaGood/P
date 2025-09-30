@@ -1,4 +1,8 @@
-"""Uppgift 5: """
+"""Uppgift 5: Bestäm om ett heltal är jämnt eller udda med modulus.
+
+Skrivet av: Mustafa Salahuddin Al-Jashaami - mual2503
+"""
+
 def main() -> None:
     try:
         number_str = input("Skriv in ett heltal: ")
@@ -8,9 +12,9 @@ def main() -> None:
         return
 
     if number % 2 == 0:
-        print(f"{number} ar ett jamnt tal")
+        print(f"{number} är ett jämnt tal")
     else:
-        print(f"{number} ar ett udda tal")
+        print(f"{number} är ett udda tal")
 
 
 if __name__ == "__main__":

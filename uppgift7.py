@@ -1,4 +1,8 @@
-"""Uppgift 7:"""
+"""Uppgift 7: Implementera Euklides algoritm för SGD/GCD.
+
+Skrivet av: Mustafa Salahuddin Al-Jashaami - mual2503
+"""
+
 def gcd(a: int, b: int) -> int:
 
     a = abs(a)

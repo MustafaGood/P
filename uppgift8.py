@@ -1,4 +1,8 @@
-"""Uppgift 8:"""
+"""Uppgift 8: Multiplikation genom upprepad addition.
+
+Skrivet av: Mustafa Salahuddin Al-Jashaami - mual2503
+"""
+
 def product_by_repeated_addition(x: int, y: int) -> int:
     sign = 1
     if x < 0:
@@ -14,6 +18,7 @@ def product_by_repeated_addition(x: int, y: int) -> int:
         svar += y
         antal += 1
     return sign * svar
+
 
 def main() -> None:
     try:
